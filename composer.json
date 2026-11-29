@@ -1,0 +1,19 @@
+{
+    "name": "error404dtir/moodle-php-client",
+    "description": "Modular, dependency-free PHP client for the Moodle web service REST API (5.2.x).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["moodle", "webservice", "rest", "client", "lms"],
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-curl": "Needed for file uploads and recommended for all requests"
+    },
+    "autoload": {
+        "psr-4": {
+            "MoodleWS\\": "src/"
+        }
+    }
+}
