@@ -1,0 +1,60 @@
+<?php
+/**
+ * Function catalog: core_* (snapshot of the Moodle 5.2 external function list).
+ * Format: 'component' => 'suffix suffix ...'   Full name = component . '_' . suffix
+ * e.g. core_course + get_courses = core_course_get_courses.
+ * Informational (discovery, strict mode). Calling unlisted functions still works.
+ * Regenerate from YOUR site (authoritative): php tools/sync-catalog.php <url> <token>
+ * Deprecated but still listed: core_course_edit_module, core_course_edit_section, core_course_get_module,
+ *   core_course_get_course_content_items, core_courseformat_create_module, core_grades_get_groups_for_selector.
+ */
+return [
+    'core_admin' => 'set_block_protection set_plugin_order set_plugin_state',
+    'core_ai' => 'delete_provider_instance get_policy_status set_action set_policy_status set_provider_order set_provider_status',
+    'core_auth' => 'confirm_user is_age_digital_consent_verification_enabled is_minor request_password_reset resend_confirmation_email',
+    'core_backup' => 'get_async_backup_links_backup get_async_backup_links_restore get_async_backup_progress get_copy_progress submit_copy_form',
+    'core_badges' => 'disable_badges enable_badges get_badge get_user_badge_by_hash get_user_badges',
+    'core_block' => 'fetch_addable_blocks get_course_blocks get_dashboard_blocks',
+    'core_blog' => 'add_entry delete_entry get_access_information get_entries prepare_entry_for_edition update_entry view_entries',
+    'core_calendar' => 'create_calendar_events delete_calendar_events delete_subscription get_action_events_by_course get_action_events_by_courses get_action_events_by_timesort get_allowed_event_types get_calendar_access_information get_calendar_day_view get_calendar_event_by_id get_calendar_events get_calendar_export_token get_calendar_monthly_view get_calendar_upcoming_view get_timestamps submit_create_update_form update_event_start_day',
+    'core_change' => 'editmode',
+    'core_check' => 'get_result_admintree',
+    'core_cohort' => 'add_cohort_members create_cohorts delete_cohort_members delete_cohorts get_cohort_members get_cohorts search_cohorts update_cohorts',
+    'core_comment' => 'add_comments delete_comments get_comments',
+    'core_competency' => 'add_competency_to_course add_competency_to_plan add_competency_to_template add_related_competency approve_plan competency_framework_viewed competency_viewed complete_plan count_competencies count_competencies_in_course count_competencies_in_template count_competency_frameworks count_course_module_competencies count_courses_using_competency count_templates count_templates_using_competency create_competency create_competency_framework create_plan create_template create_user_evidence_competency delete_competency delete_competency_framework delete_evidence delete_plan delete_template delete_user_evidence delete_user_evidence_competency duplicate_competency_framework duplicate_template get_scale_values grade_competency grade_competency_in_course grade_competency_in_plan list_competencies list_competencies_in_template list_competency_frameworks list_course_competencies list_course_module_competencies list_plan_competencies list_templates list_templates_using_competency list_user_plans move_down_competency move_up_competency plan_cancel_review_request plan_request_review plan_start_review plan_stop_review read_competency read_competency_framework read_plan read_template read_user_evidence remove_competency_from_course remove_competency_from_plan remove_competency_from_template remove_related_competency reopen_plan reorder_course_competency reorder_plan_competency reorder_template_competency request_review_of_user_evidence_linked_competencies search_competencies set_course_competency_ruleoutcome set_parent_competency template_has_related_data template_viewed unapprove_plan unlink_plan_from_template update_competency update_competency_framework update_course_competency_settings update_plan update_template user_competency_cancel_review_request user_competency_plan_viewed user_competency_request_review user_competency_start_review user_competency_stop_review user_competency_viewed user_competency_viewed_in_course user_competency_viewed_in_plan',
+    'core_completion' => 'get_activities_completion_status get_course_completion_status mark_course_self_completed override_activity_completion_status update_activity_completion_status_manually',
+    'core_contentbank' => 'copy_content delete_content rename_content set_content_visibility',
+    'core_course' => 'add_content_item_to_user_favourites check_updates create_categories create_courses delete_categories delete_courses delete_modules duplicate_course edit_module edit_section get_activity_chooser_footer get_categories get_contents get_course_content_items get_course_module get_course_module_by_instance get_courses get_courses_by_field get_enrolled_courses_by_timeline_classification get_enrolled_courses_with_action_events_by_timeline_classification get_enrolled_users_by_cmid get_module get_recent_courses get_updates_since get_user_administration_options get_user_navigation_options import_course remove_content_item_from_user_favourites search_courses set_favourite_courses toggle_activity_recommendation update_categories update_courses view_course view_module_instance_list',
+    'core_courseformat' => 'create_module file_handlers get_overview_information get_section_content_items get_state log_view_overview_information new_module update_course',
+    'core_create' => 'userfeedback_action_record',
+    'core_customfield' => 'convert_category create_category delete_category delete_field move_category move_field reload_template toggle_shared',
+    'core_dynamic' => 'tabs_get_content',
+    'core_enrol' => 'get_course_enrolment_methods get_enrolled_users get_enrolled_users_with_capability get_potential_users get_users_courses search_users submit_user_enrolment_form unenrol_user_enrolment',
+    'core_fetch' => 'notifications',
+    'core_files' => 'delete_draft_files get_files get_unused_draft_itemid upload',
+    'core_filters' => 'get_all_states get_available_in_context',
+    'core_form' => 'dynamic_form get_filetypes_browser_data',
+    'core_get' => 'component_strings fragment string strings user_dates',
+    'core_grades' => 'create_gradecategories get_enrolled_users_for_selector get_feedback get_gradable_users get_grade_tree get_gradeitems get_groups_for_selector grader_gradingpanel_point_fetch grader_gradingpanel_point_store grader_gradingpanel_scale_fetch grader_gradingpanel_scale_store update_grades',
+    'core_grading' => 'get_definitions get_gradingform_instances save_definitions',
+    'core_group' => 'add_group_members assign_grouping create_groupings create_groups delete_group_members delete_groupings delete_groups get_activity_allowed_groups get_activity_groupmode get_course_groupings get_course_groups get_course_user_groups get_group_members get_groupings get_groups get_groups_for_selector unassign_grouping update_groupings update_groups',
+    'core_h5p' => 'get_trusted_h5p_file',
+    'core_message' => 'block_user confirm_contact_request create_contact_request data_for_messagearea_search_messages decline_contact_request delete_contacts delete_conversations_by_id delete_message delete_message_for_all_users get_blocked_users get_contact_requests get_conversation get_conversation_between_users get_conversation_counts get_conversation_members get_conversation_messages get_conversations get_member_info get_message_processor get_messages get_received_contact_requests_count get_self_conversation get_unread_conversation_counts get_unread_conversations_count get_unread_notification_count get_unsent_message get_user_contacts get_user_message_preferences get_user_notification_preferences mark_all_conversation_messages_as_read mark_all_notifications_as_read mark_message_read mark_notification_read message_processor_config_form message_search_users mute_conversations search_contacts send_instant_messages send_messages_to_conversation set_default_notification set_favourite_conversations set_unsent_message unblock_user unmute_conversations unset_favourite_conversations',
+    'core_my' => 'view_page',
+    'core_notes' => 'create_notes delete_notes get_course_notes get_notes update_notes view_notes',
+    'core_output' => 'load_fontawesome_icon_system_map load_template load_template_with_dependencies poll_stored_progress',
+    'core_payment' => 'get_available_gateways',
+    'core_question' => 'get_random_question_summaries move_questions search_shared_banks update_flag',
+    'core_rating' => 'add_rating get_item_ratings',
+    'core_reportbuilder' => 'audiences_delete can_view_system_report columns_add columns_delete columns_reorder columns_sort_get columns_sort_reorder columns_sort_toggle conditions_add conditions_delete conditions_reorder conditions_reset filters_add filters_delete filters_reorder filters_reset list_reports reports_delete reports_get retrieve_report retrieve_system_report schedules_delete schedules_send schedules_toggle set_filters view_report',
+    'core_role' => 'assign_roles unassign_roles',
+    'core_search' => 'get_relevant_users get_results get_search_areas_list get_top_results view_results',
+    'core_session' => 'time_remaining touch',
+    'core_sms' => 'set_gateway_status',
+    'core_table' => 'get_dynamic_table_content',
+    'core_tag' => 'get_tag_areas get_tag_cloud get_tag_collections get_tagindex get_tagindex_per_area get_tags update_tags',
+    'core_update' => 'inplace_editable',
+    'core_user' => 'add_user_device add_user_private_files agree_site_policy create_users delete_users get_course_user_profiles get_private_files_info get_user_preferences get_users get_users_by_field prepare_private_files_for_edition remove_user_device search_identity set_user_preferences update_picture update_private_files update_user_device_public_key update_user_preferences update_users view_user_list view_user_profile',
+    'core_webservice' => 'get_site_info',
+    'core_xapi' => 'delete_state delete_states get_state get_states post_state statement_post',
+];
